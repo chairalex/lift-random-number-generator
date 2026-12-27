@@ -18,3 +18,29 @@ body {
     user-select: none;
     cursor: pointer;
 }
+
+/* .wrapper_blocking{
+    pointer-events: none;
+} */
+
+.wrapper_blocking.is_disabled{
+    cursor: not-allowed;
+}
+
+.wrapper_blocking.is_disabled .main_character{
+    pointer-events: none;
+}
+
+.stand_clear_of_doors{
+    background-color: yellow;
+    position: fixed;
+    width: 100vw;
+    margin: 0pt;
+    bottom: 0%;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    font-size: 50px;
+    text-align: center;
+    left: 0;
+}
